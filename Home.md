@@ -11,7 +11,7 @@ Example:
 ```
 
 will translate into:
-[]()
+![](implicitPartial.png)
 
 If you want to explicitly call the stdin in every invocation you must explicitly create the lambda function like this:
 
@@ -21,4 +21,4 @@ If you want to explicitly call the stdin in every invocation you must explicitly
 
 This will result in something like this:
 
-[]()
+![](explicitLambda.png)
